@@ -44,3 +44,11 @@ Die Systemd-Service-Datei `proxy-check.service` ermöglicht es, den Proxy Check 
 Der Proxy Check Service wird nun automatisch beim Systemstart gestartet und überwacht den Status des spezifischen Hosts, um den Proxy entsprechend zu setzen oder zu entfernen. Der Service wird auch automatisch neu gestartet, falls er abstürzen sollte oder das Skript einen Fehler zurückgibt.
 
 Du kannst den Status des Services mit dem Befehl `systemctl status proxy-check.service` überprüfen.
+
+### Dokumentation
+
+- [docs/README.md](docs/README.md): Index der technischen Dokumentation
+  (Englisch, primär für KI-Agenten) und der Änderungsprotokolle in
+  `docs/changes/`.
+- [AGENTS.md](AGENTS.md): Regeln und Befehle für KI-Coding-Agenten.
+- Jede Änderung bekommt eine Datei in `docs/changes/`.

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(bash -n proxy.sh)",
+      "Bash(shellcheck proxy.sh)",
+      "Bash(make help)",
+      "Bash(make check-git)",
+      "Bash(make info)"
+    ],
+    "ask": [
+      "Bash(make clean)",
+      "Bash(make setup)",
+      "Bash(make all)",
+      "Bash(make install-:*)",
+      "Bash(make set-git-local)",
+      "Bash(git push:*)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Bash(./proxy.sh:*)",
+      "Bash(sudo:*)"
+    ]
+  }
+}
